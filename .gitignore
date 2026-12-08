@@ -45,3 +45,10 @@ jspm_packages
 
 # Cloudflare
 .wrangler
+.open-next
+
+# Pagefind search index (generated on build)
+public/_pagefind
+
+# TypeScript incremental build info
+*.tsbuildinfo

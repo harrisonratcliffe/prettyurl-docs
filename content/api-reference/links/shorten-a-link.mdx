@@ -1,20 +1,28 @@
-import HttpMethodBadge from "/components/HttpMethodBadge";
+import HttpMethodBadge from "@/components/HttpMethodBadge";
 
-# Delete Link
+# Shorten A Link
 
-<HttpMethodBadge method="DELETE" /> Deletes a link.
+<HttpMethodBadge method="POST" /> Shortens a long link to a shortened one.
 
 ### Request
-#### Query Parameters
-| Name    | Type   | Required | Notes                        |
-|---------|--------|----------|------------------------------|
-| link_id | string | true     | The ID of the link to delete |
+#### Body
+| Name   | Type   | Required | Notes                                                                     |
+|--------|--------|----------|---------------------------------------------------------------------------|
+| link   | string | true     | The long link you want to shorten                                         |
+| domain | string | false    | The domain name you want to use. Not the ID. If empty, zd.lc will be used |
+| title  | string | false    | The title of your link                                                    |
 
 #### Example
 ```shell
-curl -L -X DELETE 'https://prettyurl.net/api/v1/links/<LINK_ID>' \
+curl -L -X POST 'https://prettyurl.net/api/v1/links' \
+-H 'Content-Type: application/json' \
 -H 'Accept: application/json' \
--H 'Authorization: Bearer <API_KEY>'
+-H 'Authorization: Bearer <API_KEY>' \
+-d '{
+  "link": "string",
+  "domain": "string",
+  "title": "string",
+}'
 ```
 
 ### Response
