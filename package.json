@@ -22,7 +22,7 @@
   "dependencies": {
     "@cloudflare/next-on-pages": "^1.13.12",
     "@opennextjs/cloudflare": "^1.17.1",
-    "next": "^15.5.18",
+    "next": "^15.5.29",
     "nextra": "^4.6.1",
     "nextra-theme-docs": "^4.6.1",
     "react": "^18.2.0",
