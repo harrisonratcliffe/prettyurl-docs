@@ -2,8 +2,8 @@ allowBuilds:
   esbuild: true
   workerd: true
 overrides:
-  'nextra>zod': 4.3.6
-  'nextra-theme-docs>zod': 4.3.6
+  zod: '>=4.6.6'
+  katex: '>=0.18.2'
   proxy-addr: '>=2.0.8'
   cross-spawn: '^7.1.1'
   body-parser: '>=2.4.0'
@@ -28,3 +28,5 @@ minimumReleaseAgeExclude:
   - miniflare@5.20261207.0
   - workerd@1.20261207.1
   - wrangler@4.172.0
+patchedDependencies:
+  nextra-theme-docs@4.6.1: patches/nextra-theme-docs@4.6.1.patch
