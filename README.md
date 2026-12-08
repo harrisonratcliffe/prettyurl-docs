@@ -10,4 +10,4 @@ Then, run `pnpm dev` to start the development server and visit localhost:3000.
 
 ## Production Deployment
 
-Deploying to Cloudflare Pages can be achieved by running `pnpm run deploy`.
+Preview locally with Cloudflare Workers by running `pnpm run preview`, and deploy to Cloudflare Workers by running `pnpm run deploy`.

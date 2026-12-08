@@ -1,28 +1,20 @@
-import HttpMethodBadge from "/components/HttpMethodBadge";
+import HttpMethodBadge from "@/components/HttpMethodBadge";
 
-# Shorten A Link
+# Get Link
 
-<HttpMethodBadge method="POST" /> Shortens a long link to a shortened one.
+<HttpMethodBadge method="GET" /> Returns information about a link.
 
 ### Request
-#### Body
-| Name   | Type   | Required | Notes                                                                     |
-|--------|--------|----------|---------------------------------------------------------------------------|
-| link   | string | true     | The long link you want to shorten                                         |
-| domain | string | false    | The domain name you want to use. Not the ID. If empty, zd.lc will be used |
-| title  | string | false    | The title of your link                                                    |
+#### Query Parameters
+| Name    | Type   | Required | Notes                          |
+|---------|--------|----------|--------------------------------|
+| link_id | string | true     | The ID of the link to retrieve |
 
 #### Example
 ```shell
-curl -L -X POST 'https://prettyurl.net/api/v1/links' \
--H 'Content-Type: application/json' \
+curl -L -X GET 'https://prettyurl.net/api/v1/links/<LINK_ID>' \
 -H 'Accept: application/json' \
--H 'Authorization: Bearer <API_KEY>' \
--d '{
-  "link": "string",
-  "domain": "string",
-  "title": "string",
-}'
+-H 'Authorization: Bearer <API_KEY>'
 ```
 
 ### Response

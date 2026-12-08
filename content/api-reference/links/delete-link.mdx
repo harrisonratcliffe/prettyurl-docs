@@ -1,18 +1,18 @@
-import HttpMethodBadge from "/components/HttpMethodBadge";
+import HttpMethodBadge from "@/components/HttpMethodBadge";
 
-# Get Link
+# Delete Link
 
-<HttpMethodBadge method="GET" /> Returns information about a link.
+<HttpMethodBadge method="DELETE" /> Deletes a link.
 
 ### Request
 #### Query Parameters
-| Name    | Type   | Required | Notes                          |
-|---------|--------|----------|--------------------------------|
-| link_id | string | true     | The ID of the link to retrieve |
+| Name    | Type   | Required | Notes                        |
+|---------|--------|----------|------------------------------|
+| link_id | string | true     | The ID of the link to delete |
 
 #### Example
 ```shell
-curl -L -X GET 'https://prettyurl.net/api/v1/links/<LINK_ID>' \
+curl -L -X DELETE 'https://prettyurl.net/api/v1/links/<LINK_ID>' \
 -H 'Accept: application/json' \
 -H 'Authorization: Bearer <API_KEY>'
 ```

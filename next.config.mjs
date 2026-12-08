@@ -1,8 +1,12 @@
-import nextra from 'nextra'
+import nextra from "nextra";
+import { initOpenNextCloudflareForDev } from "@opennextjs/cloudflare";
 
-const withNextra = nextra({
-  theme: 'nextra-theme-docs',
-  themeConfig: './theme.config.tsx',
+initOpenNextCloudflareForDev();
+
+const withNextra = nextra({});
+
+export default withNextra({
+  images: {
+    unoptimized: true,
+  },
 });
-
-export default withNextra();
